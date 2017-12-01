@@ -1,0 +1,1 @@
+about threads.. we can just write instead of "for", write "parfor". then the matlab execute the loop in all the available threads in parallel!! so simple:  https://www.mathworks.com/help/distcomp/parfor.html
